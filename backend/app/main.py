@@ -1,7 +1,7 @@
 from fastapi import FastAPI
-from app.config import settings
-from app.database import engine, Base
-from app.api.v1 import users, deals, tasks, comments
+from backend.app.config import settings
+from backend.app.database import engine, Base
+from backend.app.api.v1 import users, deals, tasks, comments
 
 # Create database tables
 Base.metadata.create_all(bind=engine)
