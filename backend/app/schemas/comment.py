@@ -27,3 +27,6 @@ class CommentInDBBase(CommentBase):
 
 class Comment(CommentInDBBase):
     pass
+
+class CommentInDB(CommentInDBBase):
+    pass
