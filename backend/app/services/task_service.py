@@ -1,5 +1,5 @@
 from sqlalchemy.orm import Session
-from app import models, schemas
+from backend.app import models, schemas
 from datetime import datetime, timedelta
 from sqlalchemy import and_
 

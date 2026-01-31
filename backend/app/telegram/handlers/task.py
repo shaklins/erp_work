@@ -1,9 +1,9 @@
 from aiogram import types
 from aiogram.dispatcher import FSMContext
 from aiogram.dispatcher.filters import Command
-from app.telegram.bot import dp
-from app.services import task_service, user_service
-from app.database import SessionLocal
+from backend.app.telegram.bot import dp
+from backend.app.services import task_service, user_service
+from backend.app.database import SessionLocal
 from datetime import datetime
 
 def setup(dp):

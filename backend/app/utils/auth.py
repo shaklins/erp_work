@@ -3,11 +3,11 @@ from typing import Optional
 from jose import JWTError, jwt
 from fastapi import Depends, HTTPException, status
 from fastapi.security import OAuth2PasswordBearer
-from app.config import settings
-from app import schemas
-from app.services import user_service
+from backend.app.config import settings
+from backend.app import schemas
+from backend.app.services import user_service
 from sqlalchemy.orm import Session
-from app.database import get_db
+from backend.app.database import get_db
 
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="token")
 

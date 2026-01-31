@@ -2,9 +2,9 @@ from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 from typing import List
 
-from app import schemas, models
-from app.database import get_db
-from app.services import task_service
+from backend.app import schemas, models
+from backend.app.database import get_db
+from backend.app.services import task_service
 
 router = APIRouter()
 

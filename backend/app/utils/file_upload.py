@@ -1,7 +1,7 @@
 import os
 from fastapi import UploadFile, HTTPException
 from uuid import uuid4
-from app.config import settings
+from backend.app.config import settings
 
 UPLOAD_DIR = "uploads"
 
