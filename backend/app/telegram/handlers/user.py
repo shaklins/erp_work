@@ -2,8 +2,8 @@ from aiogram import Router, F
 from aiogram.filters import Command
 from aiogram.types import Message
 from aiogram.fsm.context import FSMContext  # Если используете FSM
-from backend.app.services import user_service
-from backend.app.database import SessionLocal
+from app.services import user_service
+from app.database import SessionLocal
 
 router = Router()  # Собственный роутер для user
 

@@ -1,5 +1,5 @@
 from sqlalchemy.orm import Session
-from backend.app import models, schemas
+from app import models, schemas
 from datetime import datetime
 
 def get_deal(db: Session, deal_id: int):

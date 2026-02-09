@@ -1,6 +1,6 @@
 from sqlalchemy import Column, Integer, String, Enum, Boolean, DateTime
 from sqlalchemy.sql import func
-from backend.app.database import Base
+from app.database import Base
 from enum import Enum as PyEnum
 
 class UserRole(PyEnum):

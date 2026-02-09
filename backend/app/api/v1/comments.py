@@ -2,10 +2,10 @@ from fastapi import APIRouter, Depends, HTTPException, UploadFile, File
 from sqlalchemy.orm import Session
 from typing import List
 
-from backend.app import schemas, models
-from backend.app.database import get_db
-from backend.app.services import comment_service
-from backend.app.utils import file_upload
+from app import schemas, models
+from app.database import get_db
+from app.services import comment_service
+from app.utils import file_upload
 
 router = APIRouter()
 

@@ -1,8 +1,8 @@
 from aiogram import Router
 from aiogram.filters import Command
 from aiogram.types import Message
-from backend.app.services import task_service, user_service
-from backend.app.database import SessionLocal
+from app.services import task_service, user_service
+from app.database import SessionLocal
 from datetime import datetime
 
 router = Router()  # Роутер для задач
